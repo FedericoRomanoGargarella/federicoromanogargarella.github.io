@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://federicoromanogargarella.github.io/sitemap.xml
